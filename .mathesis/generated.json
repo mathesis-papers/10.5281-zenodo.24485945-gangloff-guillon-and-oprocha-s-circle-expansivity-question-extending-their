@@ -21,9 +21,9 @@
   "sha256": {
     "CHANGELOG.md": "d8014b7b7dbc1b784d5c0f21d3d5d25781a0190635883c89931552d8e1ecd330",
     "CITATION.cff": "6fb3a9a01af7f7b4d4bc33cfd82998132b3eafedeed3c38f58dd1103cab0f5ac",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "1efaefc4c81c526dd4f7a9203d7035c44525f60524d3b6fb4b73ba8c3693bcca",
+    "README.md": "4ad4369d05498fa198fcb1f5d920d85317c644fa5c8156dcb3954612e85c8dac",
     "formalization/nodes.json": "ae6e3dcf7f964f64d21e70d00729becaa4f401b9e0cc8f7b27af03d9a2fafbf0",
     "manuscript/circle-expansivity-note/MANIFEST.sha256": "9a87a0ca95f83649204d18f700533df0d792d02e572adbbdbd920ce80a1288cc",
     "manuscript/circle-expansivity-note/README.md": "a7ecfda1ff8c4c603264b24c8e7c9482a425cc0ae7c0c1af415b35b30d0f74be",
@@ -36,5 +36,5 @@
     "paper.pdf": "d489af0e8fee544a300ba7b40914ba469bde7ed769dff78059c085fe37e879e3",
     "source.archive": "0b651961cf259eee593cfbe53057b924682d29b0a6d06e9ee4cac945fea76e80"
   },
-  "snapshot_identity": "0b07179eae40bee022b51cb25ccdd8b77856905dafbed6998ab50714ee6fc36f"
+  "snapshot_identity": "d96d8b1cb46b8fd2c3d31f8f3dd1b040a17d2351e313c389e0f7a4b48f04341f"
 }
